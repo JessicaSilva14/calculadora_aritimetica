@@ -1,0 +1,38 @@
+.container[data-v-7f0fa0] {
+  text-align: center;
+  background-color: #f4f4f9;
+  border-radius: 8px;
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  font-family: sans-serif;
+  box-shadow: 0 4px 6px #0000001a;
+}
+
+.row[data-v-7f0fa0] {
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+  display: flex;
+}
+
+.row input[data-v-7f0fa0], .row select[data-v-7f0fa0] {
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 10px;
+  font-size: 1rem;
+}
+
+.row input[data-v-7f0fa0] {
+  width: 80px;
+}
+
+.result[data-v-7f0fa0] {
+  border-top: 2px solid #ddd;
+  padding-top: 20px;
+}
+
+.result span[data-v-7f0fa0] {
+  color: #42b983;
+}
+/*# sourceMappingURL=vue-calculator.aa436662.css.map */

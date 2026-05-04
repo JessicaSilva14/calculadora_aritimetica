@@ -1,0 +1,20 @@
+{
+  "name": "vue-calculator",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "vue": "^3.x.x"
+  },
+  "devDependencies": {
+    "@parcel/transformer-vue": "^2.16.4",
+    "parcel": "^2.x.x",
+    "sass": "^1.99.0"
+  }
+}
